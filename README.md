@@ -16,6 +16,8 @@ Analysis of 3M+ daily hard drive health records in **MySQL**, using CTEs, window
 
 ## Key findings
 Annual failure rate (AFR) = failures / drive-days x 365 x 100.
+![Failure rate by manufacturer](screenshots/afr_by_manufacturer.png)
+![Failure rate by drive age](screenshots/afr_by_drive_age.png)
 
 | Manufacturer | Failures | AFR % |
 |---|---|---|
