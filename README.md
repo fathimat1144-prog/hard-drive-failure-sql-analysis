@@ -1,4 +1,5 @@
 # Hard Drive Failure Analysis with SQL (Backblaze Drive Stats)
+![Power BI dashboard](powerbi/dashboard_screenshot.png)
 
 Analysis of 3M+ daily hard drive health records in **MySQL**, using CTEs, window functions, indexing and views, to find which drives fail, when, and what warning signs appear first.
 
